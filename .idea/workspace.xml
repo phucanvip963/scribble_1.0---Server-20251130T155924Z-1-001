@@ -1,31 +1,547 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="ArtifactsWorkspaceSettings">
+    <artifacts-to-build>
+      <artifact name="common" />
+    </artifacts-to-build>
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="2652cc97-9d22-4462-bc85-971d45f44076" name="Changes" comment="" />
+    <list default="true" id="2652cc97-9d22-4462-bc85-971d45f44076" name="Changes" comment=".">
+      <change afterPath="$PROJECT_DIR$/.idea/artifacts/common.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/artifacts/server_jar.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/lib.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/artifacts/common/common.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/artifacts/server_jar/scribble.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/META-INF/MANIFEST.MF" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/TicTacToe.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/about_us.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/author_profile.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/bootstrap/RMIServerMain.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/c.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/chat_area.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/colab_sent_received.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/api/IBookService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/api/IChatService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/api/IContestService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/api/IUserService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/dto/AuthorDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/dto/BookDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/dto/ChapterDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/dto/ChatMessageDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/dto/ChatRoomDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/dto/CommentDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/dto/ContestDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/dto/ContestEntryDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/dto/DraftDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/dto/TransactionDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/dto/UserDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/dto/UserEntryDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/dto/VisitDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/common/dto/VoteDTO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/community.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/community_1.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/contest.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/contest_entries.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/contest_read_entry.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/contest_write.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/dao/AuthorDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/dao/BookDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/dao/ChapterDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/dao/ChatDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/dao/CollaborationDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/dao/ContestDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/dao/DraftDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/dao/RatingDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/dao/ReadingListDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/dao/UserDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/dao/VisitDAO.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/dao/db_connect.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/games.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/groups_joined_owned.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/hello-view.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/history_library.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/home.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/my_works_drafts.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/nav_bar.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/profile.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/profile_info_form.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/puzzle.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/read_book.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/read_chapter.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/reading_list.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/service/BookServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/service/ChatServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/service/ContestServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/service/UserContestServiceImpl.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/sign_in.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/sign_up.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/support_author.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/transaction_page.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/weekly_results.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/write.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/com/example/scribble/write_chapter.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/database/scribble_db_2.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/game_photos/1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/game_photos/2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/game_photos/3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/game_photos/4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/game_photos/5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/about_us_photo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_10.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_11.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_12.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_13.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_14.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_15.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_16.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_17.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_18.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_19.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_20.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_21.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_22.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_23.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_24.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_25.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_26.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_27.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_28.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_29.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_30.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_31.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_32.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_33.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_7.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_8.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bc_9.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/bob.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/book1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/book10.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/book11.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/book12.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/book15.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/book2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/book3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/book4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/book5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/book6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/book7.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/book8.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/book9.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_10.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_11.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_12.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_13.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_14.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_15.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_16.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_17.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_18.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_19.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_20.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_21.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_22.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_23.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_24.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_25.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_26.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_27.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_28.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_29.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_30.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_31.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_32.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_33.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_34.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_7.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_8.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/cover_9.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/demo_cover.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/hollow_rectangle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/book_covers/lavender.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/c_1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/c_10.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/c_2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/c_3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/c_4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/c_5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/c_6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/c_7.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/c_8.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/c_9.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/c_demo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_10.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_11.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_12.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_13.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_14.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_15.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_16.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_17.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_18.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_19.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_20.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_21.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_22.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_23.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_24.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_25.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_26.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_27.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_28.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_29.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_30.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_31.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_32.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_33.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_34.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_35.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_36.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_37.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_38.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_39.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_40.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_41.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_42.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_43.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_44.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_45.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_46.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_7.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_8.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/ccp_9.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/contest_book_cover/demo_cover_photo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/crime_horror.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/fantasy.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/game_page.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/home.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/add.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/author.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/book2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/bookmark.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/bookmark1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/books.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/books3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/community.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/community2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/contest2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/cross.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/cross2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/delete.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/down.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/edit.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/email.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/emoji.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/eye.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/filter.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/filter2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/game.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/home.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/image.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/left.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/list.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/logout.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/logout2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/money.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/password.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/pen.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/pencil.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/point.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/ratting_icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/read.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/remove.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/remove2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/review.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/right.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/search.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/send.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/settings.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/show_supporters.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/signin3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/signout3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/star.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/star1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/star2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/star5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/star6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/support.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/user.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/icons/write.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/alice.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/bob.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/charlie.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/david.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/demo1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/demo2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/demo3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/demo4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/demo5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/demo6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/demo_profile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/emma.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/frank.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/grace.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/green_circle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/henry.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/hollow_circle.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/hollow_circle2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/isabel.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_1748877708726.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_24_1749119905620.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_24_1749122892287.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_24_1749128637791.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_24_1749129517520.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_24_1749134822754.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_24_1749134994265.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_24_1749137176873.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_24_1749137725375.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_24_1749137813245.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_24_1749137924024.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_24_1749137954904.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_24_1750419623993.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_24_1750603763710.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_24_1752335987946.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_24_1752336107251.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_26_1749132832375.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_26_1749135062589.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_26_1749570105695.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_26_1751260559365.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_27_1749898275496.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_30_1749916187173.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_30_1749916236396.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_30_1749916539894.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_30_1750419115796.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/profile_31_1751256430181.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/profiles/user_profile.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/sign_in.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/sign_up.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/sunflower.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/support_author.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/thiller_mystery.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/images/youth_fiction.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/img/EChat-logo-img.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/img/add-icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/img/attachment-icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/img/emoji-icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/img/send-icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/module-info.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/scribble/style/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/bootstrap/RMIServerMain.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/api/IBookService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/api/IChatService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/api/IContestService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/api/IUserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/dto/AuthorDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/dto/BookDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/dto/ChapterDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/dto/ChatMessageDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/dto/ChatRoomDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/dto/CommentDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/dto/ContestDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/dto/ContestEntryDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/dto/DraftDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/dto/TransactionDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/dto/UserDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/dto/UserEntryDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/dto/VisitDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/common/dto/VoteDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/dao/AuthorDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/dao/BookDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/dao/ChapterDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/dao/ChatDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/dao/CollaborationDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/dao/ContestDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/dao/DraftDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/dao/RatingDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/dao/ReadingListDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/dao/UserDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/dao/VisitDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/service/BookServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/service/ChatServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/service/ContestServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/service/UserContestServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scribble/src/main/resources/META-INF/MANIFEST.MF" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/session.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/scribble.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/scribble.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/AppState.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/AppState_c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/HelloApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/HelloController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/PuzzleController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/PuzzlePiece.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/TicTacToe.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/TicTacToeController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/UserSession.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/about_us.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/about_us__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/author_profile__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/c__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/colab_sent_received__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/communityChat/chat/ChatClient.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/communityChat/chat/ChatServer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/communityChat/dao/BookGroupDAO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/communityChat/dao/ChatMessageDAO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/communityChat/dao/CommunityGroupDAO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/communityChat/dao/GroupDAO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/communityChat/dao/GroupMemberDAO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/communityChat/dao/UserGroupStatusDAO.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/communityChat/example/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/communityChat/models/Book.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/communityChat/models/ChatMessage.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/communityChat/models/CommunityGroup.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/communityChat/ui/ChatApp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/communityChat/ui/ChatAreaController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/communityChat/ui/ChatMessageCell.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/communityChat/ui/MainController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/communityChat/ui/main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/contest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/contest__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/contest_entries.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/contest_entries__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/contest_read_entry.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/contest_read_entry__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/contest_write.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/contest_write__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/db_connect.java" beforeDir="false" afterPath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/dao/db_connect.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/games.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/games__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/groups_joined_owned__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/history_library__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/home.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/home__con.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/my_works_my_drafts__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/nav_bar.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/nav_bar__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/profile.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/profile__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/profile_info_edit__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/puzzle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/read_book.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/read_book__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/read_chapter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/read_chapter__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/reading_list.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/reading_list__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/sign_in.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/sign_in__controller.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/sign_up.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/sign_up__controller.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/support_author.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/support_author__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/transaction_page__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/weekly_results__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/write.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/write__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/write_chapter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/com/example/scribble/write_chapter__c.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/scribble/src/main/java/module-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scribble/src/main/resources/database/scribble_db_2.sql" beforeDir="false" afterPath="$PROJECT_DIR$/scribble/src/main/resources/database/scribble_db_2.sql" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;trongnd16092005&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/160905nira/DACS4-SERVER.git",
+    "accountId": "faa9c38c-e372-4394-9c5a-ac9613e8184b"
+  }
+}]]></component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
 }</component>
   <component name="ProjectId" id="2wIweaIs3Imp8TwpFaTG6p7nC7H" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.ChatClient.executor": "Run",
+    "Application.ChatServer.executor": "Run",
+    "Application.Main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "master",
-    "kotlin-language-version-configured": "true"
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Admin/IdeaProjects/scribble_1.0 - Server",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Artifacts",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
+    "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Admin\IdeaProjects\scribble_1.0 - Server\scribble\src\main\java\com\example\scribble\server\dao" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.28238.7" />
+        <option value="bundled-js-predefined-d6986cc7102b-a71380e98a7c-JavaScript-IU-252.28238.7" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -34,7 +550,22 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1745742493313</updated>
+      <workItem from="1763309653577" duration="1885000" />
+      <workItem from="1763311814722" duration="4000000" />
+      <workItem from="1763824725627" duration="113000" />
+      <workItem from="1763827034606" duration="1967000" />
+      <workItem from="1763983356869" duration="661000" />
+      <workItem from="1764087879970" duration="683000" />
+      <workItem from="1764154017840" duration="1633000" />
+      <workItem from="1764164295561" duration="25085000" />
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="." />
+    <option name="LAST_COMMIT_MESSAGE" value="." />
   </component>
 </project>
